@@ -31,16 +31,3 @@
   <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=FF2444" />
   <img src="https://img.shields.io/badge/Linux_/_ADB-0D1117?style=for-the-badge&logo=linux&logoColor=FF2444" />
 </p>
-
----
-
-### `// LIVE TELEMETRY`
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anhhaotran1706&theme=github_dark" alt="GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=anhhaotran1706&theme=dark&background=0d1117&border=30363d&ring=ff2444&fire=ff2444&currStreakLabel=ff2444&sideLabels=e6edf3&dates=8b949e" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anhhaotran1706&bg_color=0d1117&color=e6edf3&line=ff2444&point=ffffff&area=true&area_color=ff2444&hide_border=false&custom_title=Contribution%20Activity" alt="Activity Graph" />
-</p>
