@@ -37,7 +37,7 @@
 ### `// LIVE TELEMETRY`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anhhaotran1706&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=ff2444&icon_color=ff2444&text_color=e6edf3&border_color=30363d" alt="GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anhhaotran1706&theme=github_dark" alt="GitHub Stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=anhhaotran1706&theme=dark&background=0d1117&border=30363d&ring=ff2444&fire=ff2444&currStreakLabel=ff2444&sideLabels=e6edf3&dates=8b949e" alt="GitHub Streak" />
 </p>
 
